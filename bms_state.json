@@ -1,213 +1,365 @@
 {
   "shows": {
-    "AMBH|124274|20261221|PLATINUM": {
+    "AMBH|123929|20261218|PLATINUM": {
       "venue": "AMB Cinemas: Gachibowli",
-      "time": "09:50 AM",
-      "date": "20261221",
+      "time": "04:05 PM",
+      "date": "20261218",
       "cat": "PLATINUM",
       "price": "350.00",
       "status": "0"
     },
-    "AMBH|124274|20261221|GOLD": {
+    "AMBH|123929|20261218|GOLD": {
       "venue": "AMB Cinemas: Gachibowli",
-      "time": "09:50 AM",
-      "date": "20261221",
+      "time": "04:05 PM",
+      "date": "20261218",
       "cat": "GOLD",
       "price": "295.00",
-      "status": "3"
+      "status": "0"
     },
-    "AMBH|124274|20261221|LOUNGERS": {
-      "venue": "AMB Cinemas: Gachibowli",
-      "time": "09:50 AM",
-      "date": "20261221",
-      "cat": "LOUNGERS",
-      "price": "295.00",
-      "status": "3"
-    },
-    "AMBH|124276|20261221|PLATINUM": {
+    "AMBH|123929|20261218|LOUNGERS": {
       "venue": "AMB Cinemas: Gachibowli",
       "time": "04:05 PM",
-      "date": "20261221",
+      "date": "20261218",
+      "cat": "LOUNGERS",
+      "price": "295.00",
+      "status": "1"
+    },
+    "AMBH|123822|20261218|PLATINUM": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "04:35 PM",
+      "date": "20261218",
+      "cat": "PLATINUM",
+      "price": "350.00",
+      "status": "1"
+    },
+    "AMBH|123293|20261218|PLATINUM": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "04:50 PM",
+      "date": "20261218",
       "cat": "PLATINUM",
       "price": "350.00",
       "status": "0"
     },
-    "AMBH|124276|20261221|GOLD": {
+    "AMBH|123293|20261218|GOLD": {
       "venue": "AMB Cinemas: Gachibowli",
-      "time": "04:05 PM",
-      "date": "20261221",
+      "time": "04:50 PM",
+      "date": "20261218",
       "cat": "GOLD",
       "price": "295.00",
-      "status": "3"
+      "status": "1"
     },
-    "AMBH|124276|20261221|LOUNGERS": {
+    "AMBH|123293|20261218|LOUNGERS": {
       "venue": "AMB Cinemas: Gachibowli",
-      "time": "04:05 PM",
-      "date": "20261221",
+      "time": "04:50 PM",
+      "date": "20261218",
       "cat": "LOUNGERS",
       "price": "295.00",
-      "status": "3"
+      "status": "0"
     },
-    "AMBH|124184|20261221|PLATINUM": {
+    "AMBH|124156|20261218|PLATINUM": {
       "venue": "AMB Cinemas: Gachibowli",
-      "time": "04:40 PM",
-      "date": "20261221",
+      "time": "07:40 PM",
+      "date": "20261218",
       "cat": "PLATINUM",
       "price": "350.00",
       "status": "0"
     },
-    "AMBH|124184|20261221|GOLD": {
+    "AMBH|123931|20261218|PLATINUM": {
       "venue": "AMB Cinemas: Gachibowli",
-      "time": "04:40 PM",
-      "date": "20261221",
+      "time": "10:15 PM",
+      "date": "20261218",
+      "cat": "PLATINUM",
+      "price": "350.00",
+      "status": "0"
+    },
+    "AMBH|123931|20261218|GOLD": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "10:15 PM",
+      "date": "20261218",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "1"
+    },
+    "AMBH|123931|20261218|LOUNGERS": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "10:15 PM",
+      "date": "20261218",
+      "cat": "LOUNGERS",
+      "price": "295.00",
+      "status": "1"
+    },
+    "AMBH|123294|20261218|PLATINUM": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "11:00 PM",
+      "date": "20261218",
+      "cat": "PLATINUM",
+      "price": "350.00",
+      "status": "0"
+    },
+    "AMBH|123294|20261218|GOLD": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "11:00 PM",
+      "date": "20261218",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "1"
+    },
+    "AMBH|123294|20261218|LOUNGERS": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "11:00 PM",
+      "date": "20261218",
+      "cat": "LOUNGERS",
+      "price": "295.00",
+      "status": "0"
+    },
+    "ACEV|27303|20261218|RECLINERS": {
+      "venue": "ART CINEMAS: Vanasthalipuram",
+      "time": "04:10 PM",
+      "date": "20261218",
+      "cat": "RECLINERS",
+      "price": "350.00",
+      "status": "3"
+    },
+    "ACEV|27303|20261218|GOLD": {
+      "venue": "ART CINEMAS: Vanasthalipuram",
+      "time": "04:10 PM",
+      "date": "20261218",
       "cat": "GOLD",
       "price": "295.00",
       "status": "2"
     },
-    "AMBH|124184|20261221|LOUNGERS": {
-      "venue": "AMB Cinemas: Gachibowli",
-      "time": "04:40 PM",
-      "date": "20261221",
-      "cat": "LOUNGERS",
-      "price": "295.00",
-      "status": "3"
-    },
-    "AMBH|124278|20261221|PLATINUM": {
-      "venue": "AMB Cinemas: Gachibowli",
-      "time": "10:15 PM",
-      "date": "20261221",
-      "cat": "PLATINUM",
+    "ACEV|27643|20261218|RECLINERS": {
+      "venue": "ART CINEMAS: Vanasthalipuram",
+      "time": "04:25 PM",
+      "date": "20261218",
+      "cat": "RECLINERS",
       "price": "350.00",
-      "status": "0"
-    },
-    "AMBH|124278|20261221|GOLD": {
-      "venue": "AMB Cinemas: Gachibowli",
-      "time": "10:15 PM",
-      "date": "20261221",
-      "cat": "GOLD",
-      "price": "295.00",
       "status": "3"
     },
-    "AMBH|124278|20261221|LOUNGERS": {
-      "venue": "AMB Cinemas: Gachibowli",
-      "time": "10:15 PM",
-      "date": "20261221",
-      "cat": "LOUNGERS",
-      "price": "295.00",
-      "status": "3"
-    },
-    "AMBH|124186|20261221|PLATINUM": {
-      "venue": "AMB Cinemas: Gachibowli",
-      "time": "10:55 PM",
-      "date": "20261221",
-      "cat": "PLATINUM",
-      "price": "350.00",
-      "status": "0"
-    },
-    "AMBH|124186|20261221|GOLD": {
-      "venue": "AMB Cinemas: Gachibowli",
-      "time": "10:55 PM",
-      "date": "20261221",
+    "ACEV|27643|20261218|GOLD": {
+      "venue": "ART CINEMAS: Vanasthalipuram",
+      "time": "04:25 PM",
+      "date": "20261218",
       "cat": "GOLD",
       "price": "295.00",
       "status": "2"
     },
-    "AMBH|124186|20261221|LOUNGERS": {
-      "venue": "AMB Cinemas: Gachibowli",
-      "time": "10:55 PM",
-      "date": "20261221",
-      "cat": "LOUNGERS",
-      "price": "295.00",
-      "status": "3"
+    "ACEV|27867|20261218|RECLINERS": {
+      "venue": "ART CINEMAS: Vanasthalipuram",
+      "time": "10:15 PM",
+      "date": "20261218",
+      "cat": "RECLINERS",
+      "price": "350.00",
+      "status": "0"
     },
-    "PRHN|260393|20261221|EXECUTIVE": {
-      "venue": "Prasads Multiplex: Hyderabad",
-      "time": "08:00 AM",
-      "date": "20261221",
-      "cat": "EXECUTIVE",
+    "ACEV|27867|20261218|GOLD": {
+      "venue": "ART CINEMAS: Vanasthalipuram",
+      "time": "10:15 PM",
+      "date": "20261218",
+      "cat": "GOLD",
       "price": "295.00",
-      "status": "3"
+      "status": "2"
     },
-    "PRHN|260076|20261221|EXECUTIVE": {
-      "venue": "Prasads Multiplex: Hyderabad",
-      "time": "08:10 AM",
-      "date": "20261221",
-      "cat": "EXECUTIVE",
+    "ACEV|27305|20261218|RECLINERS": {
+      "venue": "ART CINEMAS: Vanasthalipuram",
+      "time": "10:50 PM",
+      "date": "20261218",
+      "cat": "RECLINERS",
+      "price": "350.00",
+      "status": "0"
+    },
+    "ACEV|27305|20261218|GOLD": {
+      "venue": "ART CINEMAS: Vanasthalipuram",
+      "time": "10:50 PM",
+      "date": "20261218",
+      "cat": "GOLD",
       "price": "295.00",
-      "status": "3"
+      "status": "2"
     },
-    "PRHN|260394|20261221|EXECUTIVE": {
-      "venue": "Prasads Multiplex: Hyderabad",
-      "time": "11:00 AM",
-      "date": "20261221",
-      "cat": "EXECUTIVE",
-      "price": "295.00",
-      "status": "3"
-    },
-    "PRHN|260344|20261221|EXECUTIVE": {
-      "venue": "Prasads Multiplex: Hyderabad",
-      "time": "11:10 AM",
-      "date": "20261221",
-      "cat": "EXECUTIVE",
-      "price": "295.00",
-      "status": "3"
-    },
-    "ACAS|41332|20261221|SEMI RECLINERS": {
+    "ACAS|41301|20261218|SEMI RECLINERS": {
       "venue": "AAA Cinemas: Ameerpet",
-      "time": "10:10 PM",
-      "date": "20261221",
+      "time": "04:10 PM",
+      "date": "20261218",
+      "cat": "SEMI RECLINERS",
+      "price": "350.00",
+      "status": "3"
+    },
+    "ACAS|41301|20261218|GOLD": {
+      "venue": "AAA Cinemas: Ameerpet",
+      "time": "04:10 PM",
+      "date": "20261218",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "2"
+    },
+    "ACAS|40927|20261218|SEMI RECLINERS": {
+      "venue": "AAA Cinemas: Ameerpet",
+      "time": "10:15 PM",
+      "date": "20261218",
+      "cat": "SEMI RECLINERS",
+      "price": "350.00",
+      "status": "1"
+    },
+    "ACAS|40927|20261218|GOLD": {
+      "venue": "AAA Cinemas: Ameerpet",
+      "time": "10:15 PM",
+      "date": "20261218",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "1"
+    },
+    "ACAS|41229|20261218|SEMI RECLINERS": {
+      "venue": "AAA Cinemas: Ameerpet",
+      "time": "10:20 PM",
+      "date": "20261218",
       "cat": "SEMI RECLINERS",
       "price": "350.00",
       "status": "0"
     },
-    "ACAS|41332|20261221|GOLD": {
+    "ACAS|41229|20261218|GOLD": {
       "venue": "AAA Cinemas: Ameerpet",
-      "time": "10:10 PM",
-      "date": "20261221",
+      "time": "10:20 PM",
+      "date": "20261218",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "2"
+    },
+    "AMBH|124293|20261222|PLATINUM": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "04:30 PM",
+      "date": "20261222",
+      "cat": "PLATINUM",
+      "price": "350.00",
+      "status": "0"
+    },
+    "AMBH|124293|20261222|GOLD": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "04:30 PM",
+      "date": "20261222",
       "cat": "GOLD",
       "price": "295.00",
       "status": "3"
     },
-    "ACEV|28037|20261221|RECLINERS": {
+    "AMBH|124293|20261222|LOUNGERS": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "04:30 PM",
+      "date": "20261222",
+      "cat": "LOUNGERS",
+      "price": "295.00",
+      "status": "3"
+    },
+    "AMBH|124295|20261222|PLATINUM": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "10:40 PM",
+      "date": "20261222",
+      "cat": "PLATINUM",
+      "price": "350.00",
+      "status": "0"
+    },
+    "AMBH|124295|20261222|GOLD": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "10:40 PM",
+      "date": "20261222",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "3"
+    },
+    "AMBH|124295|20261222|LOUNGERS": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "10:40 PM",
+      "date": "20261222",
+      "cat": "LOUNGERS",
+      "price": "295.00",
+      "status": "3"
+    },
+    "PRHN|260395|20261222|EXECUTIVE": {
+      "venue": "Prasads Multiplex: Hyderabad",
+      "time": "08:00 AM",
+      "date": "20261222",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "3"
+    },
+    "PRHN|260077|20261222|EXECUTIVE": {
+      "venue": "Prasads Multiplex: Hyderabad",
+      "time": "08:10 AM",
+      "date": "20261222",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "3"
+    },
+    "PRHN|260396|20261222|EXECUTIVE": {
+      "venue": "Prasads Multiplex: Hyderabad",
+      "time": "11:00 AM",
+      "date": "20261222",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "3"
+    },
+    "PRHN|260349|20261222|EXECUTIVE": {
+      "venue": "Prasads Multiplex: Hyderabad",
+      "time": "11:10 AM",
+      "date": "20261222",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "3"
+    },
+    "ACAS|41347|20261222|SEMI RECLINERS": {
+      "venue": "AAA Cinemas: Ameerpet",
+      "time": "10:10 PM",
+      "date": "20261222",
+      "cat": "SEMI RECLINERS",
+      "price": "350.00",
+      "status": "0"
+    },
+    "ACAS|41347|20261222|GOLD": {
+      "venue": "AAA Cinemas: Ameerpet",
+      "time": "10:10 PM",
+      "date": "20261222",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "3"
+    },
+    "ACEV|28059|20261222|RECLINERS": {
       "venue": "ART CINEMAS: Vanasthalipuram",
       "time": "10:25 AM",
-      "date": "20261221",
+      "date": "20261222",
       "cat": "RECLINERS",
       "price": "350.00",
       "status": "0"
     },
-    "ACEV|28037|20261221|GOLD": {
+    "ACEV|28059|20261222|GOLD": {
       "venue": "ART CINEMAS: Vanasthalipuram",
       "time": "10:25 AM",
-      "date": "20261221",
+      "date": "20261222",
       "cat": "GOLD",
       "price": "295.00",
       "status": "3"
     },
-    "ACEV|28038|20261221|RECLINERS": {
+    "ACEV|28067|20261222|RECLINERS": {
       "venue": "ART CINEMAS: Vanasthalipuram",
       "time": "07:25 PM",
-      "date": "20261221",
+      "date": "20261222",
       "cat": "RECLINERS",
       "price": "350.00",
       "status": "1"
     },
-    "ACEV|28038|20261221|GOLD": {
+    "ACEV|28067|20261222|GOLD": {
       "venue": "ART CINEMAS: Vanasthalipuram",
       "time": "07:25 PM",
-      "date": "20261221",
+      "date": "20261222",
       "cat": "GOLD",
       "price": "295.00",
       "status": "3"
     }
   },
   "dates": {
-    "20261217": "AVAILABLE",
     "20261218": "AVAILABLE",
     "20261219": "AVAILABLE",
     "20261220": "AVAILABLE",
-    "20261221": "BOOKABLE",
-    "20261222": "AVAILABLE",
-    "20261223": "AVAILABLE"
+    "20261221": "AVAILABLE",
+    "20261222": "BOOKABLE",
+    "20261223": "AVAILABLE",
+    "20261224": "NOT_OPEN"
   }
 }
